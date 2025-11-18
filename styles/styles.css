@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter";
+    overflow: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    transition: all 0.2s;
+    font-family: "Inter";
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #929292;
+    border-radius: 8px;
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: 0 0;
+    width: 6px;
+}
+
+.modal {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal .modal-box {
+    width: 900px;
+    height: fit-content;
+    min-height: 40vh;
+    max-height: 80vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    border-radius: 30px;
+}
+
+button {
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    color: #fff;
+    background: #000000;
+    border: none;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+    width: fit-content;
+    padding: 12px 15px;
+    display: flex;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .094);
+}
+
+button:hover { scale: 1.01; }
+button:active { scale: 0.97; }
+button.full { width: 100%; }
+button.outline-black {
+    color: #000;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.game-shop {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-shop > div {
+    width: 100%;
+    height: 100%;
+    padding: 25px;
+}
+
+.game-shop .shop { background-color: #ebf0ff; }
+.game-shop .cart { background-color: #ffffff; }
+
+.game-shop .shop .product-list {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    height: 85vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.game-shop .shop .product {
+    width: 200px;
+    height: fit-content;
+    padding: 10px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    user-select: none;
+    cursor: pointer;
+}
+
+.game-shop .shop .product:hover {
+    background-color: #dae3ff;
+}
+
+.game-shop .shop .product > .image {
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.game-shop .shop .product > .image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.game-shop .shop .product > div { width: 100%; }
+.game-shop .shop .product > .name {
+    padding: 5px 0;
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin-top: 10px;
+}
+
+.game-shop .shop .product > .price {
+    padding: 5px 0;
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.game-shop .shop .product > .stock.available { color: green; font-weight: 700; }
+
+.modal .modal-box > .product-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    user-select: none;
+}
+
+.modal .modal-box > .product-info > .image {
+    width: 180px;
+    aspect-ratio: 1/1.4;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.modal .modal-box > .product-info > .image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.modal .modal-box > .product-info > div { width: 100%; }
+.modal .modal-box > .product-info > .name {
+    padding: 5px 0;
+    font-weight: 600;
+    font-size: 2.5rem;
+    margin-top: 10px;
+}
+
+.modal .modal-box > .product-info > .manufacturer {
+    padding: 5px 0;
+    font-size: 1.3rem;
+}
+
+.modal .modal-box > .product-info > .description {
+    padding: 5px 0;
+    font-size: 1.15rem;
+}
+
+.modal .modal-box > .product-info > .price {
+    padding: 5px 0;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.modal .modal-box > .product-info > .platforms {
+    padding: 5px 0;
+    font-size: 1.15rem;
+}
+
+.modal .modal-box > .product-info > .stock.available { color: green; font-weight: 700; }
+
+.modal .modal-box > .product-info > .actions {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.cart > .cart-product-list {
+    width: 100%;
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.cart > .cart-product-list > .cart-product {
+    width: 100%;
+    height: 10vh;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #ececec;
+}
+.cart > .cart-product-list > .cart-product:last-child { border: none; }
+
+.cart > .cart-product-list > .cart-product > img {
+    height: 100%;
+    aspect-ratio: 1;
+    border-radius: 5px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.cart > .cart-product-list > .cart-product > .info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart > .cart-product-list > .cart-product > .info .name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    padding: 2px 0;
+}
+
+.cart > .cart-product-list > .cart-product > .info .price {
+    font-size: 1.25rem;
+    padding: 2px 0;
+    letter-spacing: 0.4px;
+}
+
+.cart > .cart-total {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+.cart > .cart-total > div { width: 100%; }
+.cart > .cart-total .price {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: right;
+}
